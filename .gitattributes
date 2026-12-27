@@ -1,0 +1,2 @@
+* text=auto eol=lf
+server/test/fixtures/*.json -diff linguist-generated
