@@ -1,6 +1,6 @@
 # Red Tetris V3 — Elm & Haskell Edition
 
-[`cepalle/red-tetris-v2`](https://github.com/cepalle/red-tetris-v2) rewritten from scratch in functional languages: an **Elm** client and a **Haskell** server. Same game, same retro space-arcade look, same rules down to the last wall kick.
+[`cepalle/red-tetris-react-ts`](https://github.com/cepalle/red-tetris-react-ts) rewritten from scratch in functional languages: an **Elm** client and a **Haskell** server. Same game, same retro space-arcade look, same rules down to the last wall kick.
 
 ## What's New in V3
 
@@ -28,8 +28,8 @@ A few things behave better than in V2:
 With Docker alone:
 
 ```bash
-docker build -t red-tetris-v3 .
-docker run --rm -p 4433:4433 red-tetris-v3      # http://localhost:4433
+docker build -t red-tetris-elm-haskell .
+docker run --rm -p 4433:4433 red-tetris-elm-haskell      # http://localhost:4433
 ```
 
 With Node, GHC 9.10 and cabal 3.14:
