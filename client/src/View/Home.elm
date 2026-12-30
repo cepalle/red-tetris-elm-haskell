@@ -30,11 +30,11 @@ marquee =
     div [ class "panel marquee" ]
         [ div [ class "marquee-line" ]
             [ Board.preview 13 (Just 'T')
-            , h1 [ class "arcade" ] [ text "RED TETRIS V3" ]
+            , h1 [ class "arcade" ] [ text "RED TETRIS" ]
             , Board.preview 13 (Just 'I')
             ]
         , div [ class "marquee-line" ]
-            [ Ui.badge "red" "RETRO SPACE-ARCADE"
+            [ Ui.badge "red" "ELM + HASKELL"
             , Ui.badge "blue" "SRS + T-SPIN + 7-BAG"
             , Ui.badge "gold" "MULTIPLAYER & AI BOTS"
             , Ui.smallButton Neutral (PanelChanged Open) "⚙ SETTINGS"

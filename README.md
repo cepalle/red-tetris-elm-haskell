@@ -1,4 +1,4 @@
-# Red Tetris V3 — Elm & Haskell Edition
+# Red Tetris — Elm & Haskell Edition
 
 [`cepalle/red-tetris-react-ts`](https://github.com/cepalle/red-tetris-react-ts) rewritten from scratch in functional languages: an **Elm** client and a **Haskell** server. Same game, same retro space-arcade look, same rules down to the last wall kick.
 

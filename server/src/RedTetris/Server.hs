@@ -32,7 +32,7 @@ data Config = Config
 
 serve :: Config -> IO ()
 serve config = Hub.withHub \hub -> do
-  putStrLn ("Red Tetris V3 listening on http://localhost:" <> show config.port)
+  putStrLn ("Red Tetris (Elm & Haskell) listening on http://localhost:" <> show config.port)
   Warp.run config.port (app config.clientDirectory hub)
 
 app :: FilePath -> Hub -> Application

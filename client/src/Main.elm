@@ -646,7 +646,7 @@ view model =
                 Offline ->
                     div [ class "offline panel" ]
                         [ h1 [ class "arcade" ] [ text "CONNECTING TO SERVER..." ]
-                        , p [] [ text "Waiting for WebSocket link to Red Tetris V3 server." ]
+                        , p [] [ text "Waiting for WebSocket link to Red Tetris (Elm & Haskell) server." ]
                         ]
 
                 InLobby _ ->
